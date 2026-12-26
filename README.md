@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-27 of 187 planned controls. This number describes the source catalog, not release status.
+30 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -36,6 +36,9 @@
 | 25 | [Sea Glass Compare](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-glass-compare) | Drag the real optical split between frosted and polished glass artwork. |
 | 26 | [Reef Route Crumb](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-route-crumb) | Select an ancestor of a genuine breadcrumb and move the route's marker. |
 | 27 | [Shell Alignment](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-shell-alignment) | Two distinct ranges align illustrated shell halves and calculate exact offset. |
+| 28 | [Bubble Notice](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-bubble-notice) | Dismiss a real slotted message as a bubble and restore it with Undo. |
+| 29 | [Fish Sort](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-fish-sort) | Stable sort of three records by actual name or length; fish rows glide into order. |
+| 30 | [Dive Timer](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-dive-timer) | Real monotonic elapsed seconds rotate a dial; start, pause and reset. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
