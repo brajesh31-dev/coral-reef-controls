@@ -37,3 +37,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Sea Glass Compare | `npm install @brajesh31-dev/reef-glass-compare` | `<reef-glass-compare>` |
 | Reef Route Crumb | `npm install @brajesh31-dev/reef-route-crumb` | `<reef-route-crumb>` |
 | Shell Alignment | `npm install @brajesh31-dev/reef-shell-alignment` | `<reef-shell-alignment>` |
+| Bubble Notice | `npm install @brajesh31-dev/reef-bubble-notice` | `<reef-bubble-notice>` |
+| Fish Sort | `npm install @brajesh31-dev/reef-fish-sort` | `<reef-fish-sort>` |
+| Dive Timer | `npm install @brajesh31-dev/reef-dive-timer` | `<reef-dive-timer>` |
