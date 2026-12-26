@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-12 of 187 planned controls. This number describes the source catalog, not release status.
+15 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -21,6 +21,9 @@
 | 10 | [Urchin Select](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-urchin-select) | Independently selectable directions extend groups of urchin spines. |
 | 11 | [Nautilus Dial](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-nautilus-dial) | Native angle range rotates a shell with a mechanical index. |
 | 12 | [Hermit Picker](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-hermit-picker) | Native select docks three distinct shells onto a hermit crab. |
+| 13 | [Seahorse Hold](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-seahorse-hold) | Deliberate 750ms hold curls its tail and commits one confirmation; early release cancels. |
+| 14 | [Manta Tabs](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-manta-tabs) | Keyboard-accessible tab selection folds the manta wings and reveals actual slotted panels. |
+| 15 | [Coral Pigment](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-coral-pigment) | Native color input changes the exact pigment applied to original coral branches. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
