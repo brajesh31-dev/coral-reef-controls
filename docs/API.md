@@ -9,3 +9,6 @@ Each control uses real form internals and reset callbacks.
 - Starfish Rating: integer 1–5, defaults 3, native radio selection.
 - Turtle Disclosure: boolean open, string form value, defaults closed, slot for real content.
 - Buoy Depth: integer 0–30 metres, defaults 12.
+- Urchin Select: selected array of north/east/south/west, JSON form value, defaults north.
+- Nautilus Dial: angle 0–180 in 5° increments, defaults 45.
+- Hermit Picker: spiral/conch/scallop, defaults spiral.
