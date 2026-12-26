@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-18 of 187 planned controls. This number describes the source catalog, not release status.
+21 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -27,6 +27,9 @@
 | 16 | [Crab Claw Range](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-crab-claw-range) | Native range overlay lets the pointer control the actual articulated claws. |
 | 17 | [Reef Tunnel Search](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-tunnel-search) | Real search highlights matching configurable tunnel labels using light beams. |
 | 18 | [Bubble Order](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-bubble-order) | Reorder four bubbles through real pointer and keyboard buttons; rising positions track saved order. |
+| 19 | [Diver Confirm](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-diver-confirm) | Two-step review lifts a helmet visor; confirmation seals it and can be undone. |
+| 20 | [Sponge Capacity](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-sponge-capacity) | Allocate and release eight visible pores with a conserved capacity limit. |
+| 21 | [Shell Tags](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-shell-tags) | Input actual unique text tags; each shell token can be removed and reset. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
