@@ -11,6 +11,7 @@
   },
   "exports": {
     "./reef-anemone-segments": "./controls/reef-anemone-segments.js",
+    "./reef-ballast-transfer": "./controls/reef-ballast-transfer.js",
     "./reef-bubble-notice": "./controls/reef-bubble-notice.js",
     "./reef-bubble-order": "./controls/reef-bubble-order.js",
     "./reef-buoy-depth": "./controls/reef-buoy-depth.js",
