@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-21 of 187 planned controls. This number describes the source catalog, not release status.
+24 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -30,6 +30,9 @@
 | 19 | [Diver Confirm](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-diver-confirm) | Two-step review lifts a helmet visor; confirmation seals it and can be undone. |
 | 20 | [Sponge Capacity](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-sponge-capacity) | Allocate and release eight visible pores with a conserved capacity limit. |
 | 21 | [Shell Tags](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-shell-tags) | Input actual unique text tags; each shell token can be removed and reset. |
+| 22 | [Squid Ink Password](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-password-iris) | Native password visibility opens or closes a squid eye shutter without changing text. |
+| 23 | [Lunar Date](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-lunar-date) | Native selected date determines an approximate astronomical lunar age and phase. |
+| 24 | [Current Stick](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-current-stick) | Direct pointer or two native range axes move an actual bounded current vector. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
