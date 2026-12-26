@@ -3,3 +3,6 @@
 - Jellyfish Current Range: integer 0–100, defaults 50; actual drift and tentacle geometry.
 - Shoal Count: integer 0–8, defaults 4; native bounded quantity and stepper buttons.
 Each control uses real form internals and reset callbacks.
+- Octopus Grip Check: boolean checked, string form true/false, default released.
+- Anemone Segments: coral/gold/violet, defaults coral, native radio semantics.
+- Tide Gate Range: JSON {lower,upper}, bounded integers 0–100 and ordered, defaults 20–80.
