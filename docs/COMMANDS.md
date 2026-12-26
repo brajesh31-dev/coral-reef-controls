@@ -16,3 +16,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Octopus Grip Check | `npm install @brajesh31-dev/reef-octopus-grip` | `<reef-octopus-grip>` |
 | Anemone Segments | `npm install @brajesh31-dev/reef-anemone-segments` | `<reef-anemone-segments>` |
 | Tide Gate Range | `npm install @brajesh31-dev/reef-tide-gate` | `<reef-tide-gate>` |
+| Starfish Rating | `npm install @brajesh31-dev/reef-starfish-rating` | `<reef-starfish-rating>` |
+| Turtle Disclosure | `npm install @brajesh31-dev/reef-turtle-disclosure` | `<reef-turtle-disclosure>` |
+| Buoy Depth | `npm install @brajesh31-dev/reef-buoy-depth` | `<reef-buoy-depth>` |
