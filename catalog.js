@@ -8,5 +8,8 @@ export const ITEMS=[
 {"slug": "reef-tide-gate", "tag": "reef-tide-gate", "title": "Tide Gate Range", "description": "Constrained low/high native ranges define the exact illustrated tide window."},
 {"slug": "reef-starfish-rating", "tag": "reef-starfish-rating", "title": "Starfish Rating", "description": "Native 1–5 rating illuminates the exact number of calcified starfish arms."},
 {"slug": "reef-turtle-disclosure", "tag": "reef-turtle-disclosure", "title": "Turtle Disclosure", "description": "A real expandable details region draws the turtle out of its shell."},
-{"slug": "reef-buoy-depth", "tag": "reef-buoy-depth", "title": "Buoy Depth", "description": "Native depth range pays out a mooring line to the selected metre mark."}
+{"slug": "reef-buoy-depth", "tag": "reef-buoy-depth", "title": "Buoy Depth", "description": "Native depth range pays out a mooring line to the selected metre mark."},
+{"slug": "reef-urchin-select", "tag": "reef-urchin-select", "title": "Urchin Select", "description": "Independently selectable directions extend groups of urchin spines."},
+{"slug": "reef-nautilus-dial", "tag": "reef-nautilus-dial", "title": "Nautilus Dial", "description": "Native angle range rotates a shell with a mechanical index."},
+{"slug": "reef-hermit-picker", "tag": "reef-hermit-picker", "title": "Hermit Picker", "description": "Native select docks three distinct shells onto a hermit crab."}
 ];
