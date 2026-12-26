@@ -12,3 +12,6 @@ Each control uses real form internals and reset callbacks.
 - Urchin Select: selected array of north/east/south/west, JSON form value, defaults north.
 - Nautilus Dial: angle 0–180 in 5° increments, defaults 45.
 - Hermit Picker: spiral/conch/scallop, defaults spiral.
+- Seahorse Hold: count of confirmed 750ms holds, defaults zero; early release cancels.
+- Manta Tabs: feeding/gliding/resting, named slots, defaults feeding.
+- Coral Pigment: validated six-digit hex string, defaults #eb907f.
