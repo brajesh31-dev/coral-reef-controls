@@ -31,3 +31,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Diver Confirm | `npm install @brajesh31-dev/reef-diver-confirm` | `<reef-diver-confirm>` |
 | Sponge Capacity | `npm install @brajesh31-dev/reef-sponge-capacity` | `<reef-sponge-capacity>` |
 | Shell Tags | `npm install @brajesh31-dev/reef-shell-tags` | `<reef-shell-tags>` |
+| Squid Ink Password | `npm install @brajesh31-dev/reef-password-iris` | `<reef-password-iris>` |
+| Lunar Date | `npm install @brajesh31-dev/reef-lunar-date` | `<reef-lunar-date>` |
+| Current Stick | `npm install @brajesh31-dev/reef-current-stick` | `<reef-current-stick>` |
