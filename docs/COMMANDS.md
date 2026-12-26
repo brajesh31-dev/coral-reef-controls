@@ -34,3 +34,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Squid Ink Password | `npm install @brajesh31-dev/reef-password-iris` | `<reef-password-iris>` |
 | Lunar Date | `npm install @brajesh31-dev/reef-lunar-date` | `<reef-lunar-date>` |
 | Current Stick | `npm install @brajesh31-dev/reef-current-stick` | `<reef-current-stick>` |
+| Sea Glass Compare | `npm install @brajesh31-dev/reef-glass-compare` | `<reef-glass-compare>` |
+| Reef Route Crumb | `npm install @brajesh31-dev/reef-route-crumb` | `<reef-route-crumb>` |
+| Shell Alignment | `npm install @brajesh31-dev/reef-shell-alignment` | `<reef-shell-alignment>` |
