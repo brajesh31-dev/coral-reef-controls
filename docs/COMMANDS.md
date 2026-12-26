@@ -22,3 +22,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Urchin Select | `npm install @brajesh31-dev/reef-urchin-select` | `<reef-urchin-select>` |
 | Nautilus Dial | `npm install @brajesh31-dev/reef-nautilus-dial` | `<reef-nautilus-dial>` |
 | Hermit Picker | `npm install @brajesh31-dev/reef-hermit-picker` | `<reef-hermit-picker>` |
+| Seahorse Hold | `npm install @brajesh31-dev/reef-seahorse-hold` | `<reef-seahorse-hold>` |
+| Manta Tabs | `npm install @brajesh31-dev/reef-manta-tabs` | `<reef-manta-tabs>` |
+| Coral Pigment | `npm install @brajesh31-dev/reef-coral-pigment` | `<reef-coral-pigment>` |
