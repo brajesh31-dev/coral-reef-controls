@@ -17,5 +17,8 @@ export const ITEMS=[
 {"slug": "reef-coral-pigment", "tag": "reef-coral-pigment", "title": "Coral Pigment", "description": "Native color input changes the exact pigment applied to original coral branches."},
 {"slug": "reef-crab-claw-range", "tag": "reef-crab-claw-range", "title": "Crab Claw Range", "description": "Native range overlay lets the pointer control the actual articulated claws."},
 {"slug": "reef-tunnel-search", "tag": "reef-tunnel-search", "title": "Reef Tunnel Search", "description": "Real search highlights matching configurable tunnel labels using light beams."},
-{"slug": "reef-bubble-order", "tag": "reef-bubble-order", "title": "Bubble Order", "description": "Reorder four bubbles through real pointer and keyboard buttons; rising positions track saved order."}
+{"slug": "reef-bubble-order", "tag": "reef-bubble-order", "title": "Bubble Order", "description": "Reorder four bubbles through real pointer and keyboard buttons; rising positions track saved order."},
+{"slug": "reef-diver-confirm", "tag": "reef-diver-confirm", "title": "Diver Confirm", "description": "Two-step review lifts a helmet visor; confirmation seals it and can be undone."},
+{"slug": "reef-sponge-capacity", "tag": "reef-sponge-capacity", "title": "Sponge Capacity", "description": "Allocate and release eight visible pores with a conserved capacity limit."},
+{"slug": "reef-shell-tags", "tag": "reef-shell-tags", "title": "Shell Tags", "description": "Input actual unique text tags; each shell token can be removed and reset."}
 ];
