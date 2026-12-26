@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-24 of 187 planned controls. This number describes the source catalog, not release status.
+27 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -33,6 +33,9 @@
 | 22 | [Squid Ink Password](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-password-iris) | Native password visibility opens or closes a squid eye shutter without changing text. |
 | 23 | [Lunar Date](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-lunar-date) | Native selected date determines an approximate astronomical lunar age and phase. |
 | 24 | [Current Stick](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-current-stick) | Direct pointer or two native range axes move an actual bounded current vector. |
+| 25 | [Sea Glass Compare](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-glass-compare) | Drag the real optical split between frosted and polished glass artwork. |
+| 26 | [Reef Route Crumb](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-route-crumb) | Select an ancestor of a genuine breadcrumb and move the route's marker. |
+| 27 | [Shell Alignment](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-shell-alignment) | Two distinct ranges align illustrated shell halves and calculate exact offset. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
