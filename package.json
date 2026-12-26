@@ -11,11 +11,14 @@
   },
   "exports": {
     "./reef-anemone-segments": "./controls/reef-anemone-segments.js",
+    "./reef-buoy-depth": "./controls/reef-buoy-depth.js",
     "./reef-jelly-current": "./controls/reef-jelly-current.js",
     "./reef-octopus-grip": "./controls/reef-octopus-grip.js",
     "./reef-pearl-clam": "./controls/reef-pearl-clam.js",
     "./reef-shoal-count": "./controls/reef-shoal-count.js",
-    "./reef-tide-gate": "./controls/reef-tide-gate.js"
+    "./reef-starfish-rating": "./controls/reef-starfish-rating.js",
+    "./reef-tide-gate": "./controls/reef-tide-gate.js",
+    "./reef-turtle-disclosure": "./controls/reef-turtle-disclosure.js"
   },
   "files": [
     "controls",
