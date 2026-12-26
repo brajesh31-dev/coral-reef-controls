@@ -6,3 +6,6 @@ Each control uses real form internals and reset callbacks.
 - Octopus Grip Check: boolean checked, string form true/false, default released.
 - Anemone Segments: coral/gold/violet, defaults coral, native radio semantics.
 - Tide Gate Range: JSON {lower,upper}, bounded integers 0–100 and ordered, defaults 20–80.
+- Starfish Rating: integer 1–5, defaults 3, native radio selection.
+- Turtle Disclosure: boolean open, string form value, defaults closed, slot for real content.
+- Buoy Depth: integer 0–30 metres, defaults 12.
