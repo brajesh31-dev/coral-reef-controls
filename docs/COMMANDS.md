@@ -13,3 +13,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Pearl Clam Toggle | `npm install @brajesh31-dev/reef-pearl-clam` | `<reef-pearl-clam>` |
 | Jellyfish Current Range | `npm install @brajesh31-dev/reef-jelly-current` | `<reef-jelly-current>` |
 | Shoal Count Stepper | `npm install @brajesh31-dev/reef-shoal-count` | `<reef-shoal-count>` |
+| Octopus Grip Check | `npm install @brajesh31-dev/reef-octopus-grip` | `<reef-octopus-grip>` |
+| Anemone Segments | `npm install @brajesh31-dev/reef-anemone-segments` | `<reef-anemone-segments>` |
+| Tide Gate Range | `npm install @brajesh31-dev/reef-tide-gate` | `<reef-tide-gate>` |
