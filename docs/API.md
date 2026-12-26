@@ -18,3 +18,6 @@ Each control uses real form internals and reset callbacks.
 - Crab Claw Range: integer 0–100%, defaults 35, direct native range overlay.
 - Reef Tunnel Search: string query and items (up to four short labels); matches getter, defaults empty query.
 - Bubble Order: validates a four-item order permutation; JSON form value, defaults air/foam/mist/pearl.
+- Diver Confirm: state idle/review/confirmed, boolean string form value, confirm event on explicit action only.
+- Sponge Capacity: 0–8 filled units, available getter is conserved, defaults 3.
+- Shell Tags: up to six unique strings (20 characters each), JSON form value, defaults reef/pearl.
