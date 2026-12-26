@@ -15,3 +15,6 @@ Each control uses real form internals and reset callbacks.
 - Seahorse Hold: count of confirmed 750ms holds, defaults zero; early release cancels.
 - Manta Tabs: feeding/gliding/resting, named slots, defaults feeding.
 - Coral Pigment: validated six-digit hex string, defaults #eb907f.
+- Crab Claw Range: integer 0–100%, defaults 35, direct native range overlay.
+- Reef Tunnel Search: string query and items (up to four short labels); matches getter, defaults empty query.
+- Bubble Order: validates a four-item order permutation; JSON form value, defaults air/foam/mist/pearl.
