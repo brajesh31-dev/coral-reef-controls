@@ -19,3 +19,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Starfish Rating | `npm install @brajesh31-dev/reef-starfish-rating` | `<reef-starfish-rating>` |
 | Turtle Disclosure | `npm install @brajesh31-dev/reef-turtle-disclosure` | `<reef-turtle-disclosure>` |
 | Buoy Depth | `npm install @brajesh31-dev/reef-buoy-depth` | `<reef-buoy-depth>` |
+| Urchin Select | `npm install @brajesh31-dev/reef-urchin-select` | `<reef-urchin-select>` |
+| Nautilus Dial | `npm install @brajesh31-dev/reef-nautilus-dial` | `<reef-nautilus-dial>` |
+| Hermit Picker | `npm install @brajesh31-dev/reef-hermit-picker` | `<reef-hermit-picker>` |
