@@ -30,3 +30,4 @@ Each control uses real form internals and reset callbacks.
 - Bubble Notice: dismissed boolean; slot content and reversible dismiss/restore.
 - Fish Sort: original/name/size, stable sorted record getter.
 - Dive Timer: elapsed integer seconds, running getter, start/pause/reset, uses monotonic performance time.
+- Ballast Transfer: port 0–100 integer, starboard exactly 100 minus port; allocation getter; defaults 50, sound opt-in.
