@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-6 of 187 planned controls. This number describes the source catalog, not release status.
+9 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -15,6 +15,9 @@
 | 4 | [Octopus Grip Check](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-octopus-grip) | Native checkbox curls two original tentacles around a selected token; reverse releases. |
 | 5 | [Anemone Segments](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-anemone-segments) | Select one anemone using native radio choices; its tentacles extend as the others retract. |
 | 6 | [Tide Gate Range](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-tide-gate) | Constrained low/high native ranges define the exact illustrated tide window. |
+| 7 | [Starfish Rating](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-starfish-rating) | Native 1–5 rating illuminates the exact number of calcified starfish arms. |
+| 8 | [Turtle Disclosure](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-turtle-disclosure) | A real expandable details region draws the turtle out of its shell. |
+| 9 | [Buoy Depth](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-buoy-depth) | Native depth range pays out a mooring line to the selected metre mark. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
