@@ -40,3 +40,4 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Bubble Notice | `npm install @brajesh31-dev/reef-bubble-notice` | `<reef-bubble-notice>` |
 | Fish Sort | `npm install @brajesh31-dev/reef-fish-sort` | `<reef-fish-sort>` |
 | Dive Timer | `npm install @brajesh31-dev/reef-dive-timer` | `<reef-dive-timer>` |
+| Ballast Transfer | `npm install @brajesh31-dev/reef-ballast-transfer` | `<reef-ballast-transfer>` |
