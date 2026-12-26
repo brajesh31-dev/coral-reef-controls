@@ -26,5 +26,8 @@ export const ITEMS=[
 {"slug": "reef-current-stick", "version": 2, "tag": "reef-current-stick", "title": "Current Stick", "description": "Direct pointer or two native range axes move an actual bounded current vector."},
 {"slug": "reef-glass-compare", "tag": "reef-glass-compare", "title": "Sea Glass Compare", "description": "Drag the real optical split between frosted and polished glass artwork."},
 {"slug": "reef-route-crumb", "tag": "reef-route-crumb", "title": "Reef Route Crumb", "description": "Select an ancestor of a genuine breadcrumb and move the route's marker."},
-{"slug": "reef-shell-alignment", "tag": "reef-shell-alignment", "title": "Shell Alignment", "description": "Two distinct ranges align illustrated shell halves and calculate exact offset."}
+{"slug": "reef-shell-alignment", "tag": "reef-shell-alignment", "title": "Shell Alignment", "description": "Two distinct ranges align illustrated shell halves and calculate exact offset."},
+{"slug": "reef-bubble-notice", "tag": "reef-bubble-notice", "title": "Bubble Notice", "description": "Dismiss a real slotted message as a bubble and restore it with Undo."},
+{"slug": "reef-fish-sort", "tag": "reef-fish-sort", "title": "Fish Sort", "description": "Stable sort of three records by actual name or length; fish rows glide into order."},
+{"slug": "reef-dive-timer", "tag": "reef-dive-timer", "title": "Dive Timer", "description": "Real monotonic elapsed seconds rotate a dial; start, pause and reset."}
 ];
