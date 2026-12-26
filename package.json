@@ -11,8 +11,10 @@
   },
   "exports": {
     "./reef-anemone-segments": "./controls/reef-anemone-segments.js",
+    "./reef-bubble-order": "./controls/reef-bubble-order.js",
     "./reef-buoy-depth": "./controls/reef-buoy-depth.js",
     "./reef-coral-pigment": "./controls/reef-coral-pigment.js",
+    "./reef-crab-claw-range": "./controls/reef-crab-claw-range.js",
     "./reef-hermit-picker": "./controls/reef-hermit-picker.js",
     "./reef-jelly-current": "./controls/reef-jelly-current.js",
     "./reef-manta-tabs": "./controls/reef-manta-tabs.js",
@@ -23,6 +25,7 @@
     "./reef-shoal-count": "./controls/reef-shoal-count.js",
     "./reef-starfish-rating": "./controls/reef-starfish-rating.js",
     "./reef-tide-gate": "./controls/reef-tide-gate.js",
+    "./reef-tunnel-search": "./controls/reef-tunnel-search.js",
     "./reef-turtle-disclosure": "./controls/reef-turtle-disclosure.js",
     "./reef-urchin-select": "./controls/reef-urchin-select.js"
   },
