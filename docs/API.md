@@ -24,3 +24,6 @@ Each control uses real form internals and reset callbacks.
 - Squid Ink Password: string native password, visible boolean; demo redacts entered values.
 - Lunar Date: ISO date 1900–2100; approximate lunar age via 29.530588853-day synodic period relative to 2000-01-06 18:14 UTC; not an ephemeris.
 - Current Stick: vector {x,y}, bounded -100 to 100 by 10; JSON form value, defaults center.
+- Sea Glass Compare: split 0–100%, defaults 50.
+- Reef Route Crumb: index 0–3, trail getter, defaults Pearl (3).
+- Shell Alignment: alignment object left/right 0–100 by 5; difference getter, JSON form value, defaults 30/70.
