@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-30 of 187 planned controls. This number describes the source catalog, not release status.
+31 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -39,6 +39,7 @@
 | 28 | [Bubble Notice](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-bubble-notice) | Dismiss a real slotted message as a bubble and restore it with Undo. |
 | 29 | [Fish Sort](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-fish-sort) | Stable sort of three records by actual name or length; fish rows glide into order. |
 | 30 | [Dive Timer](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-dive-timer) | Real monotonic elapsed seconds rotate a dial; start, pause and reset. |
+| 31 | [Ballast Transfer](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-ballast-transfer) | A brass rail actuator redistributes a conserved 100-unit fluid balance between layered glass chambers. Optional original contact sound. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
