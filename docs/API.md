@@ -27,3 +27,6 @@ Each control uses real form internals and reset callbacks.
 - Sea Glass Compare: split 0–100%, defaults 50.
 - Reef Route Crumb: index 0–3, trail getter, defaults Pearl (3).
 - Shell Alignment: alignment object left/right 0–100 by 5; difference getter, JSON form value, defaults 30/70.
+- Bubble Notice: dismissed boolean; slot content and reversible dismiss/restore.
+- Fish Sort: original/name/size, stable sorted record getter.
+- Dive Timer: elapsed integer seconds, running getter, start/pause/reset, uses monotonic performance time.
