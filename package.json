@@ -10,9 +10,12 @@
     "url": "git+https://github.com/brajesh31-dev/coral-reef-controls.git"
   },
   "exports": {
+    "./reef-anemone-segments": "./controls/reef-anemone-segments.js",
     "./reef-jelly-current": "./controls/reef-jelly-current.js",
+    "./reef-octopus-grip": "./controls/reef-octopus-grip.js",
     "./reef-pearl-clam": "./controls/reef-pearl-clam.js",
-    "./reef-shoal-count": "./controls/reef-shoal-count.js"
+    "./reef-shoal-count": "./controls/reef-shoal-count.js",
+    "./reef-tide-gate": "./controls/reef-tide-gate.js"
   },
   "files": [
     "controls",
