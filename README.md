@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-9 of 187 planned controls. This number describes the source catalog, not release status.
+12 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -18,6 +18,9 @@
 | 7 | [Starfish Rating](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-starfish-rating) | Native 1–5 rating illuminates the exact number of calcified starfish arms. |
 | 8 | [Turtle Disclosure](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-turtle-disclosure) | A real expandable details region draws the turtle out of its shell. |
 | 9 | [Buoy Depth](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-buoy-depth) | Native depth range pays out a mooring line to the selected metre mark. |
+| 10 | [Urchin Select](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-urchin-select) | Independently selectable directions extend groups of urchin spines. |
+| 11 | [Nautilus Dial](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-nautilus-dial) | Native angle range rotates a shell with a mechanical index. |
+| 12 | [Hermit Picker](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-hermit-picker) | Native select docks three distinct shells onto a hermit crab. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
