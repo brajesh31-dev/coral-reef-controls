@@ -23,5 +23,8 @@ export const ITEMS=[
 {"slug": "reef-shell-tags", "tag": "reef-shell-tags", "title": "Shell Tags", "description": "Input actual unique text tags; each shell token can be removed and reset."},
 {"slug": "reef-password-iris", "tag": "reef-password-iris", "title": "Squid Ink Password", "description": "Native password visibility opens or closes a squid eye shutter without changing text."},
 {"slug": "reef-lunar-date", "tag": "reef-lunar-date", "title": "Lunar Date", "description": "Native selected date determines an approximate astronomical lunar age and phase."},
-{"slug": "reef-current-stick", "tag": "reef-current-stick", "title": "Current Stick", "description": "Direct pointer or two native range axes move an actual bounded current vector."}
+{"slug": "reef-current-stick", "version": 2, "tag": "reef-current-stick", "title": "Current Stick", "description": "Direct pointer or two native range axes move an actual bounded current vector."},
+{"slug": "reef-glass-compare", "tag": "reef-glass-compare", "title": "Sea Glass Compare", "description": "Drag the real optical split between frosted and polished glass artwork."},
+{"slug": "reef-route-crumb", "tag": "reef-route-crumb", "title": "Reef Route Crumb", "description": "Select an ancestor of a genuine breadcrumb and move the route's marker."},
+{"slug": "reef-shell-alignment", "tag": "reef-shell-alignment", "title": "Shell Alignment", "description": "Two distinct ranges align illustrated shell halves and calculate exact offset."}
 ];
