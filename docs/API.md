@@ -16,8 +16,11 @@ Each control uses real form internals and reset callbacks.
 - Manta Tabs: feeding/gliding/resting, named slots, defaults feeding.
 - Coral Pigment: validated six-digit hex string, defaults #eb907f.
 - Crab Claw Range: integer 0–100%, defaults 35, direct native range overlay.
-- Reef Tunnel Search: string query and items (up to four short labels); matches getter, defaults empty query.
+- Reef Tunnel Search: string query and items (up to four short labels); results getter, defaults empty query.
 - Bubble Order: validates a four-item order permutation; JSON form value, defaults air/foam/mist/pearl.
 - Diver Confirm: state idle/review/confirmed, boolean string form value, confirm event on explicit action only.
 - Sponge Capacity: 0–8 filled units, available getter is conserved, defaults 3.
 - Shell Tags: up to six unique strings (20 characters each), JSON form value, defaults reef/pearl.
+- Squid Ink Password: string native password, visible boolean; demo redacts entered values.
+- Lunar Date: ISO date 1900–2100; approximate lunar age via 29.530588853-day synodic period relative to 2000-01-06 18:14 UTC; not an ephemeris.
+- Current Stick: vector {x,y}, bounded -100 to 100 by 10; JSON form value, defaults center.
