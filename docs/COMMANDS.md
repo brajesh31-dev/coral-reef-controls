@@ -28,3 +28,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Crab Claw Range | `npm install @brajesh31-dev/reef-crab-claw-range` | `<reef-crab-claw-range>` |
 | Reef Tunnel Search | `npm install @brajesh31-dev/reef-tunnel-search` | `<reef-tunnel-search>` |
 | Bubble Order | `npm install @brajesh31-dev/reef-bubble-order` | `<reef-bubble-order>` |
+| Diver Confirm | `npm install @brajesh31-dev/reef-diver-confirm` | `<reef-diver-confirm>` |
+| Sponge Capacity | `npm install @brajesh31-dev/reef-sponge-capacity` | `<reef-sponge-capacity>` |
+| Shell Tags | `npm install @brajesh31-dev/reef-shell-tags` | `<reef-shell-tags>` |
