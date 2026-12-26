@@ -25,3 +25,6 @@ Umbrella: `npm install @brajesh31-dev/coral-reef-controls`.
 | Seahorse Hold | `npm install @brajesh31-dev/reef-seahorse-hold` | `<reef-seahorse-hold>` |
 | Manta Tabs | `npm install @brajesh31-dev/reef-manta-tabs` | `<reef-manta-tabs>` |
 | Coral Pigment | `npm install @brajesh31-dev/reef-coral-pigment` | `<reef-coral-pigment>` |
+| Crab Claw Range | `npm install @brajesh31-dev/reef-crab-claw-range` | `<reef-crab-claw-range>` |
+| Reef Tunnel Search | `npm install @brajesh31-dev/reef-tunnel-search` | `<reef-tunnel-search>` |
+| Bubble Order | `npm install @brajesh31-dev/reef-bubble-order` | `<reef-bubble-order>` |
