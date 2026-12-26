@@ -1,0 +1,38 @@
+{
+  "name": "@brajesh31-dev/coral-reef-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-file original underwater-inspired UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/coral-reef-controls.git"
+  },
+  "exports": {
+    "./reef-jelly-current": "./controls/reef-jelly-current.js",
+    "./reef-pearl-clam": "./controls/reef-pearl-clam.js",
+    "./reef-shoal-count": "./controls/reef-shoal-count.js"
+  },
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "catalog.js",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
