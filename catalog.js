@@ -14,5 +14,8 @@ export const ITEMS=[
 {"slug": "reef-hermit-picker", "tag": "reef-hermit-picker", "title": "Hermit Picker", "description": "Native select docks three distinct shells onto a hermit crab."},
 {"slug": "reef-seahorse-hold", "tag": "reef-seahorse-hold", "title": "Seahorse Hold", "description": "Deliberate 750ms hold curls its tail and commits one confirmation; early release cancels."},
 {"slug": "reef-manta-tabs", "tag": "reef-manta-tabs", "title": "Manta Tabs", "description": "Keyboard-accessible tab selection folds the manta wings and reveals actual slotted panels."},
-{"slug": "reef-coral-pigment", "tag": "reef-coral-pigment", "title": "Coral Pigment", "description": "Native color input changes the exact pigment applied to original coral branches."}
+{"slug": "reef-coral-pigment", "tag": "reef-coral-pigment", "title": "Coral Pigment", "description": "Native color input changes the exact pigment applied to original coral branches."},
+{"slug": "reef-crab-claw-range", "tag": "reef-crab-claw-range", "title": "Crab Claw Range", "description": "Native range overlay lets the pointer control the actual articulated claws."},
+{"slug": "reef-tunnel-search", "tag": "reef-tunnel-search", "title": "Reef Tunnel Search", "description": "Real search highlights matching configurable tunnel labels using light beams."},
+{"slug": "reef-bubble-order", "tag": "reef-bubble-order", "title": "Bubble Order", "description": "Reorder four bubbles through real pointer and keyboard buttons; rising positions track saved order."}
 ];
