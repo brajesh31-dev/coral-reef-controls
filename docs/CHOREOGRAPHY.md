@@ -1,0 +1,2 @@
+# Choreography
+Pearl Clam: the scalloped shell stretches open around its hinge, pearl emerges and accent rays appear; the reverse hides it. Jellyfish Current: as percentage changes, a single outlined jellyfish traverses the observed position and tentacles bend relative to the direction. Shoal Count: every indexed fish enters or leaves its own position, exact bound 0–8. Reduced motion preserves the state without transitions.
