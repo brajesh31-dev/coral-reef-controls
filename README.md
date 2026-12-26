@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/coral-reef-controls/) · [Choreography](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Install](docs/INSTALL.md)
 
 ## Catalog
-15 of 187 planned controls. This number describes the source catalog, not release status.
+18 of 187 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -24,6 +24,9 @@
 | 13 | [Seahorse Hold](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-seahorse-hold) | Deliberate 750ms hold curls its tail and commits one confirmation; early release cancels. |
 | 14 | [Manta Tabs](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-manta-tabs) | Keyboard-accessible tab selection folds the manta wings and reveals actual slotted panels. |
 | 15 | [Coral Pigment](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-coral-pigment) | Native color input changes the exact pigment applied to original coral branches. |
+| 16 | [Crab Claw Range](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-crab-claw-range) | Native range overlay lets the pointer control the actual articulated claws. |
+| 17 | [Reef Tunnel Search](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-tunnel-search) | Real search highlights matching configurable tunnel labels using light beams. |
+| 18 | [Bubble Order](https://brajesh31-dev.github.io/coral-reef-controls/demo.html?control=reef-bubble-order) | Reorder four bubbles through real pointer and keyboard buttons; rising positions track saved order. |
 
 ## Use
 Download one standalone module and include it in your own HTML with `type="module"`. No build step, external artwork, fonts or libraries.
