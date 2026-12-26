@@ -29,5 +29,6 @@ export const ITEMS=[
 {"slug": "reef-shell-alignment", "tag": "reef-shell-alignment", "title": "Shell Alignment", "description": "Two distinct ranges align illustrated shell halves and calculate exact offset."},
 {"slug": "reef-bubble-notice", "tag": "reef-bubble-notice", "title": "Bubble Notice", "description": "Dismiss a real slotted message as a bubble and restore it with Undo."},
 {"slug": "reef-fish-sort", "tag": "reef-fish-sort", "title": "Fish Sort", "description": "Stable sort of three records by actual name or length; fish rows glide into order."},
-{"slug": "reef-dive-timer", "tag": "reef-dive-timer", "title": "Dive Timer", "description": "Real monotonic elapsed seconds rotate a dial; start, pause and reset."}
+{"slug": "reef-dive-timer", "tag": "reef-dive-timer", "title": "Dive Timer", "description": "Real monotonic elapsed seconds rotate a dial; start, pause and reset."},
+{"slug": "reef-ballast-transfer", "tag": "reef-ballast-transfer", "title": "Ballast Transfer", "description": "A brass rail actuator redistributes a conserved 100-unit fluid balance between layered glass chambers. Optional original contact sound."}
 ];
